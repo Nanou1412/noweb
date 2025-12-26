@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>OG Image Generator</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #333;
+            font-family: system-ui;
+            padding: 40px;
+        }
+        .og-container {
+            width: 1200px;
+            height: 630px;
+            background: linear-gradient(135deg, #171717 0%, #262626 100%);
+            border-radius: 0;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px;
+        }
+        .circle1 {
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: #c9a962;
+            opacity: 0.1;
+            border-radius: 50%;
+        }
+        .circle2 {
+            position: absolute;
+            bottom: -80px;
+            left: -80px;
+            width: 300px;
+            height: 300px;
+            background: #c9a962;
+            opacity: 0.08;
+            border-radius: 50%;
+        }
+        .logo {
+            font-size: 28px;
+            color: #fff;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #c9a962 0%, #d4bc7a 100%);
+            color: #171717;
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 64px;
+            color: #fff;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+        h1 span {
+            background: linear-gradient(135deg, #c9a962 0%, #d4bc7a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .price {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 32px 0;
+        }
+        .old-price {
+            font-size: 32px;
+            color: #666;
+            text-decoration: line-through;
+        }
+        .new-price {
+            font-size: 56px;
+            color: #fff;
+            font-weight: 800;
+        }
+        .features {
+            font-size: 22px;
+            color: #a3a3a3;
+            margin-bottom: 32px;
+        }
+        .cta {
+            display: inline-block;
+            background: linear-gradient(135deg, #c9a962 0%, #d4bc7a 100%);
+            color: #171717;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .email {
+            position: absolute;
+            bottom: 30px;
+            right: 40px;
+            color: #525252;
+            font-size: 16px;
+        }
+        .instructions {
+            margin-top: 40px;
+            color: #fff;
+            text-align: center;
+            max-width: 600px;
+        }
+        .instructions h2 {
+            margin-bottom: 16px;
+        }
+        .instructions ol {
+            text-align: left;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="og-container" id="ogImage">
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+        
+        <div class="logo">🚀 NoWeb</div>
+        
+        <div class="badge">🎉 NEW YEAR SPECIAL</div>
+        
+        <h1>Your Professional Website<br><span>Ready in 3 Days</span></h1>
+        
+        <div class="price">
+            <span class="old-price">$2300</span>
+            <span class="new-price">$1000</span>
+        </div>
+        
+        <div class="features">Custom design • Mobile responsive • SEO optimized</div>
+        
+        <div class="cta">Book a Free Call →</div>
+        
+        <div class="email">nowebcontact@gmail.com</div>
+    </div>
+    
+    <div class="instructions">
+        <h2>📸 How to save as PNG:</h2>
+        <ol>
+            <li>Open this page in Chrome or Safari</li>
+            <li>Right-click on the image above</li>
+            <li>Select "Inspect" to open DevTools</li>
+            <li>Right-click on the og-container div</li>
+            <li>Select "Capture node screenshot"</li>
+            <li>Save as <strong>og-image.png</strong></li>
+        </ol>
+        <p style="margin-top: 20px; opacity: 0.7;">Or use a screenshot tool to capture the 1200x630 image above.</p>
+    </div>
+</body>
+</html>

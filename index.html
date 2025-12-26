@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoWeb - Professional Website Creation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+    <!-- Meta & Open Graph -->
+    <meta name="description" content="Professional showcase website delivered in 3 days. Limited offer: $1000. Support 7/7 and management $99/month.">
+    <meta property="og:title" content="NoWeb — Pro site in 3 days">
+    <meta property="og:description" content="Limited offer: showcase site for $1000. Book a free 15-min call.">
+    <meta property="og:image" content="/og-image.svg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://noweb.example/">
+
+    <!-- GA4: Add your Measurement ID when ready -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+</head>
+<body>
+    <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to content</a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🚀</span>
+                NoWeb
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#process">How it works</a></li>
+                <li><a href="#booking">Contact</a></li>
+            </ul>
+            <a href="#booking" class="btn btn-primary nav-cta">Book a call</a>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-eyebrow">🎁 New Year Special — Limited time offer</p>
+                <h1>Your professional website — <span class="highlight">ready in 3 days</span></h1>
+                <p class="hero-subtitle">Start 2025 strong with a site that converts. $2300 value, now just $1000.</p>
+                
+                <div class="trust-badges">
+                    <div class="trust-item">
+                        <i class="fas fa-calendar-day"></i>
+                        <span>Delivered in 3 days</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-handshake"></i>
+                        <span>Transparent pricing — no hidden fees</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-server"></i>
+                        <span>Hosting & SSL included</span>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <!-- A/B CTA: two variants, JS selects and stores the variant in session -->
+                    <a href="#booking" class="btn btn-primary btn-large" data-variant="A" id="ctaVariantA">
+                        <i class="fas fa-calendar-check"></i>
+                        Book a free 15‑min discovery call
+                    </a>
+                    <a href="#booking" class="btn btn-secondary btn-large" data-variant="B" id="ctaVariantB" style="display:none;">
+                        <i class="fas fa-flag-checkered"></i>
+                        Get my site in 3 days
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Days delivery</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">$1000</span>
+                        <span class="stat-label">Fixed price</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Satisfaction guarantee</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img class="hero-screenshot" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1400&q=80&auto=format&fit=crop" alt="Professional website on laptop" />
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- Pricing Section - MOVED UP -->
+    <section id="pricing" class="pricing" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🎄 Holiday Special</span>
+                <h2>Start 2025 with a <span class="highlight">pro website</span></h2>
+                <p>Exclusive offer for the holidays. Don't miss out.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Création du site -->
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">🎉 NEW YEAR SPECIAL</div>
+                    <div class="pricing-header">
+                        <h3>Launch your business in 2025</h3>
+                        <p>Offer valid until January 31</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="original-price">$2300</span>
+                        <span class="currency">$</span>
+                        <span class="amount">1000</span>
+                    </div>
+                    <div class="savings-badge">
+                        <i class="fas fa-gift"></i> Holiday deal — Save $1300
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Custom design</li>
+                        <li><i class="fas fa-check"></i> Up to 5 pages</li>
+                        <li><i class="fas fa-check"></i> Mobile responsive</li>
+                        <li><i class="fas fa-check"></i> SEO optimized</li>
+                        <li><i class="fas fa-check"></i> Contact form</li>
+                        <li><i class="fas fa-check"></i> <strong>3-day delivery</strong></li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary btn-block btn-large">
+                        Book a call
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Abonnement mensuel -->
+                <div class="pricing-card">
+                    <div class="pricing-badge-secondary">🔧 MANAGEMENT</div>
+                    <div class="pricing-header">
+                        <h3>We handle everything</h3>
+                        <p>So you can focus on your business</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Hosting included</li>
+                        <li><i class="fas fa-check"></i> Domain name</li>
+                        <li><i class="fas fa-check"></i> SSL certificate</li>
+                        <li><i class="fas fa-check"></i> Updates & security</li>
+                        <li><i class="fas fa-check"></i> 7/7 support</li>
+                        <li><i class="fas fa-check"></i> Minor edits included</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-secondary btn-block btn-large">Subscribe</a>
+                    <p class="subscription-note">
+                        <i class="fas fa-info-circle"></i> Cancel anytime
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How it works</span>
+                <h2>From idea to launch — <span class="highlight">in 3 steps</span></h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Discovery call</h3>
+                    <p>15-minute call to understand your business and goals. No commitment.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Design & build</h3>
+                    <p>We create your site. You review and give feedback. Revisions included.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Launch</h3>
+                    <p>Your site goes live. We handle hosting, SSL, and ongoing support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2>Free <span class="highlight">15-min</span> call</h2>
+                    <p>We discuss your project. No obligation.</p>
+                    
+                    <div class="guarantee-box">
+                        <div class="guarantee-icon">🛡️</div>
+                        <div class="guarantee-content">
+                            <h4>Our guarantees</h4>
+                            <ul>
+                                <li><strong>Satisfaction guaranteed</strong></li>
+                                <li><strong>3-day delivery</strong></li>
+                                <li><strong>Support 7/7</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:nowebcontact@gmail.com" style="color: inherit; text-decoration: none;">nowebcontact@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="booking-form-wrapper calendly-wrapper">
+                    <div class="form-urgency" style="background:var(--gray-100); animation:none;">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Pick a time that works for you</span>
+                    </div>
+                    <!-- Calendly inline placeholder -->
+                    <div id="calendlyContainer" class="calendly-inline-placeholder" style="min-width:320px; min-height:200px;">
+                        <div class="calendly-load-prompt">
+                            <p>Click below to load our calendar (secure)</p>
+                            <button id="loadCalendlyBtn" class="btn btn-primary">Load calendar</button>
+                        </div>
+                    </div>
+                    <p class="calendly-note">
+                        <i class="fas fa-check-circle"></i>
+                        Instant confirmation by email
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-simple" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+                <div class="footer-brand" style="display: flex; align-items: center; gap: 16px;">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🚀</span>
+                        NoWeb
+                    </a>
+                </div>
+                <div style="display: flex; align-items: center; gap: 24px;">
+                    <a href="mailto:nowebcontact@gmail.com" style="color: var(--gray-400); text-decoration: none;">
+                        <i class="fas fa-envelope"></i> nowebcontact@gmail.com
+                    </a>
+                    <a href="#booking" class="btn btn-primary" style="padding: 10px 20px;">Book a call</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NoWeb. All rights reserved. | <a href="privacy.html" style="color: var(--gray-400);">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 id="successModalTitle">Booking confirmed!</h3>
+            <p>Thank you for your request. We will contact you shortly to confirm your appointment.</p>
+            <button id="successModalClose" class="btn btn-primary" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Sticky reserve button (mobile) -->
+    <div class="sticky-reserve" aria-hidden="false">
+        <a href="#booking" class="btn btn-primary" id="stickyReserveBtn" aria-label="Book a call">Book</a>
+    </div>
+
+    <!-- GDPR Consent Banner -->
+    <div id="gdprBanner" class="gdpr-banner" role="dialog" aria-live="polite" style="display:none;">
+        <p>We use third-party services (Calendly) that may set cookies. Do you accept loading the calendar?</p>
+        <div style="display:flex; gap:8px;">
+            <button id="gdprAccept" class="btn btn-primary">Accept</button>
+            <button id="gdprDecline" class="btn btn-secondary">Decline</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
